@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanguarda Solidária | Inovação Humanitária</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">VANGUARDA<span>.</span></div>
+        <nav class="nav-desktop">
+            <a href="#sobre">Sobre</a>
+            <a href="#transparencia">Impacto</a>
+            <a href="#projetos">Projetos</a>
+            <button class="btn-nav trigger-donation">Doar Agora</button>
+        </nav>
+        <button class="menu-toggle" id="menu-open">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <div class="mobile-overlay" id="mobile-menu-screen">
+        <button class="close-btn" id="menu-close">&times;</button>
+        <nav class="overlay-links">
+            <a href="#sobre">Sobre</a>
+            <a href="#transparencia">Impacto</a>
+            <a href="#projetos">Projetos</a>
+            <button class="btn-principal trigger-donation">Doar Agora</button>
+        </nav>
+    </div>
+
+    <section class="hero" id="sobre">
+        <div class="hero-content">
+            <span class="tag">Urgência & Tecnologia</span>
+            <h1>Inovação que alcança quem mais precisa.</h1>
+            <p>Unimos engenharia avançada e logística ágil para entregar soluções de saúde e saneamento onde o mundo é mais crítico.</p>
+            <div class="hero-btns">
+                <button class="btn-principal trigger-donation">Quero Contribuir</button>
+                <button class="btn-secundario">Conheça a Tecnologia</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="impacto" id="transparencia">
+        <div class="impacto-grid">
+            <div class="stat-card">
+                <h2 id="vidas-cont">0</h2>
+                <p>Vidas Impactadas</p>
+            </div>
+            <div class="stat-card">
+                <h2 id="proj-cont">0</h2>
+                <p>Cidades Atendidas</p>
+            </div>
+            <div class="stat-card">
+                <h2 id="invest-cont">0</h2>
+                <p>Investimento Tech</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projetos" id="projetos">
+        <div class="section-title">
+            <span>Nossa Atuação</span>
+            <h2>Frentes de Emergência</h2>
+        </div>
+        <div class="grid-projetos">
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?q=80&w=600')"></div>
+                <div class="card-body">
+                    <span class="category">Saúde</span>
+                    <h3>Clínicas Móveis Tech</h3>
+                    <p>Telemedicina e diagnóstico rápido em zonas de conflito isoladas.</p>
+                    <button class="btn-text">Ver detalhes &rarr;</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1544333346-64670698730b?q=80&w=600')"></div>
+                <div class="card-body">
+                    <span class="category">Saneamento</span>
+                    <h3>Água Potável</h3>
+                    <p>Sistemas modulares de purificação para comunidades sem rede elétrica.</p>
+                    <button class="btn-text">Ver detalhes &rarr;</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?q=80&w=600')"></div>
+                <div class="card-body">
+                    <span class="category">Logística</span>
+                    <h3>Drones de Carga</h3>
+                    <p>Entrega de medicamentos críticos em terrenos de difícil acesso.</p>
+                    <button class="btn-text">Ver detalhes &rarr;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">VANGUARDA<span>.</span></div>
+                <p>Transformando doações em soluções tecnológicas de alto impacto social.</p>
+            </div>
+            <div class="footer-nav">
+                <h4>Institucional</h4>
+                <ul>
+                    <li><a href="#">Transparência</a></li>
+                    <li><a href="#">Relatórios Anuais</a></li>
+                    <li><a href="#">Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Conecte-se</h4>
+                <div class="social-icons">
+                    <span>Instagram</span>
+                    <span>LinkedIn</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Vanguarda Solidária. Organização internacional sem fins lucrativos.
+        </div>
+    </footer>
+
+    <div class="modal" id="modal-donation">
+        <div class="modal-box">
+            <button class="close-btn" id="modal-close">&times;</button>
+            <h3>Sua doação salva vidas</h3>
+            <p>Selecione um valor para investir na causa:</p>
+            <div class="donation-grid">
+                <button class="val-btn" data-val="40">R$ 40</button>
+                <button class="val-btn" data-val="80">R$ 80</button>
+                <button class="val-btn active" data-val="150">R$ 150</button>
+                <input type="number" placeholder="Outro valor" class="input-custom">
+            </div>
+            <div id="pix-area" class="pix-container" style="display:none;">
+                <div class="qr-placeholder">QR CODE PIX</div>
+                <p class="pix-code">vanguarda-solidaria-pix-0001</p>
+                <button class="btn-copy">Copiar Código</button>
+            </div>
+            <button class="btn-finalizar" id="btn-confirm">Confirmar Doação</button>
+        </div>
+    </div>
+
+    <div class="sticky-footer-btn trigger-donation">DOAR AGORA</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
